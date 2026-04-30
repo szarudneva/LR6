@@ -13,7 +13,7 @@ public class Game {
     private TimerFactory timerFactory;
     private MillisecondTimer millisecondTimer;
     private TickTimer tickTimer;
-    private boolean running = false;
+    private int running = false;
     private boolean paused = false;        // НОВОЕ ПОЛЕ
     private Thread gameThread;
     private boolean testMode = false;
