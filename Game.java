@@ -82,7 +82,7 @@ public class Game {
             long pauseDuration = System.currentTimeMillis() - pausedTime;
             startTime += pauseDuration;
 
-            timerFactory.resumeAllTimers();
+            timerFactory.resumeAllTimers();//commit3 in branch2
             System.out.println("Игра продолжена");
         }
     }
