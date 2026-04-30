@@ -45,7 +45,7 @@ public class Game {
         saboteur.start();
 
         startTime = System.currentTimeMillis();
-        running = true;
+        paused = true;
         paused = false;
 
         if (!testMode) {
