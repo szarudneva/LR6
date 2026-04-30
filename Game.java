@@ -97,7 +97,7 @@ public class Game {
 
         System.out.println("Пытаемся установить ПЕРВУЮ мину в клетку с цифрой...");
 
-        List<Cell> cellsWithTiles = new ArrayList<>();
+        List<Cell> cellsWithTiles = new ArrayList<>();//commit4 in branch2
         for (int y = 0; y < gameField.getHeight(); y++) {
             for (int x = 0; x < gameField.getWidth(); x++) {
                 Cell cell = gameField.getCell(x, y);
